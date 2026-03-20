@@ -1,0 +1,476 @@
+{
+  "logistics": {
+    "warehouses": [
+      {
+        "name": "Склад Север",
+        "address": "Москва, Ленинградское шоссе, 10",
+        "inventory": [
+          {
+            "cargo_id": "G001",
+            "weight": 137,
+            "destination": "Склад Восток"
+          },
+          {
+            "cargo_id": "G002",
+            "weight": 184,
+            "destination": "Склад Запад"
+          },
+          {
+            "cargo_id": "G003",
+            "weight": 231,
+            "destination": "Склад Центр"
+          },
+          {
+            "cargo_id": "G004",
+            "weight": 278,
+            "destination": "Склад Юг"
+          },
+          {
+            "cargo_id": "G005",
+            "weight": 325,
+            "destination": "Склад Восток"
+          },
+          {
+            "cargo_id": "G006",
+            "weight": 372,
+            "destination": "Склад Запад"
+          },
+          {
+            "cargo_id": "G007",
+            "weight": 419,
+            "destination": "Склад Центр"
+          },
+          {
+            "cargo_id": "G008",
+            "weight": 466,
+            "destination": "Склад Юг"
+          },
+          {
+            "cargo_id": "G009",
+            "weight": 513,
+            "destination": "Склад Восток"
+          },
+          {
+            "cargo_id": "G010",
+            "weight": 560,
+            "destination": "Склад Запад"
+          }
+        ]
+      },
+      {
+        "name": "Склад Юг",
+        "address": "Ростов-на-Дону, ул. Портовая, 18",
+        "inventory": [
+          {
+            "cargo_id": "G011",
+            "weight": 607,
+            "destination": "Склад Север"
+          },
+          {
+            "cargo_id": "G012",
+            "weight": 94,
+            "destination": "Склад Восток"
+          },
+          {
+            "cargo_id": "G013",
+            "weight": 141,
+            "destination": "Склад Запад"
+          },
+          {
+            "cargo_id": "G014",
+            "weight": 188,
+            "destination": "Склад Центр"
+          },
+          {
+            "cargo_id": "G015",
+            "weight": 235,
+            "destination": "Склад Север"
+          },
+          {
+            "cargo_id": "G016",
+            "weight": 282,
+            "destination": "Склад Восток"
+          },
+          {
+            "cargo_id": "G017",
+            "weight": 329,
+            "destination": "Склад Запад"
+          },
+          {
+            "cargo_id": "G018",
+            "weight": 376,
+            "destination": "Склад Центр"
+          },
+          {
+            "cargo_id": "G019",
+            "weight": 423,
+            "destination": "Склад Север"
+          },
+          {
+            "cargo_id": "G020",
+            "weight": 470,
+            "destination": "Склад Восток"
+          }
+        ]
+      },
+      {
+        "name": "Склад Восток",
+        "address": "Казань, ул. Магистральная, 7",
+        "inventory": [
+          {
+            "cargo_id": "G021",
+            "weight": 517,
+            "destination": "Склад Центр"
+          },
+          {
+            "cargo_id": "G022",
+            "weight": 564,
+            "destination": "Склад Север"
+          },
+          {
+            "cargo_id": "G023",
+            "weight": 611,
+            "destination": "Склад Юг"
+          },
+          {
+            "cargo_id": "G024",
+            "weight": 98,
+            "destination": "Склад Запад"
+          },
+          {
+            "cargo_id": "G025",
+            "weight": 145,
+            "destination": "Склад Центр"
+          },
+          {
+            "cargo_id": "G026",
+            "weight": 192,
+            "destination": "Склад Север"
+          },
+          {
+            "cargo_id": "G027",
+            "weight": 239,
+            "destination": "Склад Юг"
+          },
+          {
+            "cargo_id": "G028",
+            "weight": 286,
+            "destination": "Склад Запад"
+          },
+          {
+            "cargo_id": "G029",
+            "weight": 333,
+            "destination": "Склад Центр"
+          },
+          {
+            "cargo_id": "G030",
+            "weight": 380,
+            "destination": "Склад Север"
+          }
+        ]
+      },
+      {
+        "name": "Склад Запад",
+        "address": "Санкт-Петербург, Выборгское шоссе, 25",
+        "inventory": [
+          {
+            "cargo_id": "G031",
+            "weight": 427,
+            "destination": "Склад Восток"
+          },
+          {
+            "cargo_id": "G032",
+            "weight": 474,
+            "destination": "Склад Центр"
+          },
+          {
+            "cargo_id": "G033",
+            "weight": 521,
+            "destination": "Склад Север"
+          },
+          {
+            "cargo_id": "G034",
+            "weight": 568,
+            "destination": "Склад Юг"
+          },
+          {
+            "cargo_id": "G035",
+            "weight": 615,
+            "destination": "Склад Восток"
+          },
+          {
+            "cargo_id": "G036",
+            "weight": 102,
+            "destination": "Склад Центр"
+          },
+          {
+            "cargo_id": "G037",
+            "weight": 149,
+            "destination": "Склад Север"
+          },
+          {
+            "cargo_id": "G038",
+            "weight": 196,
+            "destination": "Склад Юг"
+          },
+          {
+            "cargo_id": "G039",
+            "weight": 243,
+            "destination": "Склад Восток"
+          },
+          {
+            "cargo_id": "G040",
+            "weight": 290,
+            "destination": "Склад Центр"
+          }
+        ]
+      },
+      {
+        "name": "Склад Центр",
+        "address": "Нижний Новгород, ул. Логистическая, 3",
+        "inventory": [
+          {
+            "cargo_id": "G041",
+            "weight": 337,
+            "destination": "Склад Юг"
+          },
+          {
+            "cargo_id": "G042",
+            "weight": 384,
+            "destination": "Склад Восток"
+          },
+          {
+            "cargo_id": "G043",
+            "weight": 431,
+            "destination": "Склад Запад"
+          },
+          {
+            "cargo_id": "G044",
+            "weight": 478,
+            "destination": "Склад Север"
+          },
+          {
+            "cargo_id": "G045",
+            "weight": 525,
+            "destination": "Склад Юг"
+          },
+          {
+            "cargo_id": "G046",
+            "weight": 572,
+            "destination": "Склад Восток"
+          },
+          {
+            "cargo_id": "G047",
+            "weight": 619,
+            "destination": "Склад Запад"
+          },
+          {
+            "cargo_id": "G048",
+            "weight": 106,
+            "destination": "Склад Север"
+          },
+          {
+            "cargo_id": "G049",
+            "weight": 153,
+            "destination": "Склад Юг"
+          },
+          {
+            "cargo_id": "G050",
+            "weight": 200,
+            "destination": "Склад Восток"
+          }
+        ]
+      }
+    ],
+    "drivers": [
+      {
+        "name": "Иван Петров",
+        "license": "LIC-1001"
+      },
+      {
+        "name": "Анна Смирнова",
+        "license": "LIC-1002"
+      },
+      {
+        "name": "Олег Кузнецов",
+        "license": "LIC-1003"
+      },
+      {
+        "name": "Мария Волкова",
+        "license": "LIC-1004"
+      },
+      {
+        "name": "Дмитрий Соколов",
+        "license": "LIC-1005"
+      },
+      {
+        "name": "Елена Попова",
+        "license": "LIC-1006"
+      },
+      {
+        "name": "Сергей Иванов",
+        "license": "LIC-1007"
+      },
+      {
+        "name": "Наталья Морозова",
+        "license": "LIC-1008"
+      },
+      {
+        "name": "Алексей Лебедев",
+        "license": "LIC-1009"
+      },
+      {
+        "name": "Татьяна Орлова",
+        "license": "LIC-1010"
+      }
+    ],
+    "routes": [
+      {
+        "route_id": "R001",
+        "driver": "Иван Петров",
+        "cargo_list": [
+          "G001",
+          "G002",
+          "G003",
+          "G004",
+          "G005"
+        ],
+        "distance_km": 120
+      },
+      {
+        "route_id": "R002",
+        "driver": "Анна Смирнова",
+        "cargo_list": [
+          "G006",
+          "G007",
+          "G008"
+        ],
+        "distance_km": 95
+      },
+      {
+        "route_id": "R003",
+        "driver": "Олег Кузнецов",
+        "cargo_list": [
+          "G009",
+          "G010",
+          "G011",
+          "G012",
+          "G013",
+          "G018"
+        ],
+        "distance_km": 210
+      },
+      {
+        "route_id": "R004",
+        "driver": "Мария Волкова",
+        "cargo_list": [
+          "G014",
+          "G015"
+        ],
+        "distance_km": 80
+      },
+      {
+        "route_id": "R005",
+        "driver": "Иван Петров",
+        "cargo_list": [
+          "G016",
+          "G017",
+          "G019"
+        ],
+        "distance_km": 160
+      },
+      {
+        "route_id": "R006",
+        "driver": "Дмитрий Соколов",
+        "cargo_list": [
+          "G020",
+          "G021",
+          "G022",
+          "G023",
+          "G024",
+          "G025",
+          "G027"
+        ],
+        "distance_km": 260
+      },
+      {
+        "route_id": "R007",
+        "driver": "Елена Попова",
+        "cargo_list": [
+          "G026",
+          "G028",
+          "G029",
+          "G030"
+        ],
+        "distance_km": 140
+      },
+      {
+        "route_id": "R008",
+        "driver": "Анна Смирнова",
+        "cargo_list": [
+          "G031",
+          "G032"
+        ],
+        "distance_km": 75
+      },
+      {
+        "route_id": "R009",
+        "driver": "Сергей Иванов",
+        "cargo_list": [
+          "G033",
+          "G034",
+          "G035",
+          "G036",
+          "G037"
+        ],
+        "distance_km": 180
+      },
+      {
+        "route_id": "R010",
+        "driver": "Наталья Морозова",
+        "cargo_list": [
+          "G038",
+          "G039",
+          "G040",
+          "G041",
+          "G005"
+        ],
+        "distance_km": 230
+      },
+      {
+        "route_id": "R011",
+        "driver": "Алексей Лебедев",
+        "cargo_list": [
+          "G042",
+          "G043",
+          "G044",
+          "G045",
+          "G046",
+          "G018"
+        ],
+        "distance_km": 190
+      },
+      {
+        "route_id": "R012",
+        "driver": "Татьяна Орлова",
+        "cargo_list": [
+          "G047",
+          "G048",
+          "G049",
+          "G050",
+          "G027"
+        ],
+        "distance_km": 220
+      },
+      {
+        "route_id": "R013",
+        "driver": "Иван Петров",
+        "cargo_list": [
+          "G012",
+          "G045"
+        ],
+        "distance_km": 110
+      }
+    ]
+  }
+}

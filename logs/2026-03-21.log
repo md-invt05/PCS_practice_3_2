@@ -1,0 +1,5 @@
+2026-03-21T00:11:55+0300 INFO: Старт робота: C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem2_var8\resource\fbb2ac42-62d7-41bc-bc49-bafb1ff22a04\pilot_441.py
+2026-03-21T00:11:55+0300 ERROR: C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem2_var8\resource\fbb2ac42-62d7-41bc-bc49-bafb1ff22a04\pilot_441.py Ошибка: name 'logistics_basic_report' is not defined
+2026-03-21T00:12:32+0300 INFO: Старт робота: C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem2_var8\resource\323a65ca-42c5-43e4-9bc8-4eb3c0af8f1e\pilot_441.py
+2026-03-21T00:22:02+0300 INFO: Старт робота: C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem2_var8\resource\6fd24191-1d46-47ab-8d7e-232c8dd1bbe2\pilot_441.py
+2026-03-21T00:22:38+0300 INFO: Завершение работы робота: C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem2_var8\resource\6fd24191-1d46-47ab-8d7e-232c8dd1bbe2\pilot_441.py
